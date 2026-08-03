@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitBoh Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:-apple-system,system-ui,sans-serif;max-width:700px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}
+h1{font-size:1.6em}h2{font-size:1.2em;margin-top:1.5em}
+</style>
+</head>
+<body>
+<h1>Privacy Policy for FitBoh</h1>
+<p><em>Last updated: August 2, 2026</em></p>
+<p>FitBoh ("the app") is developed by Beau Perdieu. This policy explains what information the app collects and how it's used.</p>
+
+<h2>Information We Collect</h2>
+<p>When you sign in with Apple, we receive:</p>
+<ul>
+<li>A unique account identifier</li>
+<li>Your name and/or email address (or Apple's private relay email, if you chose to hide it)</li>
+</ul>
+<p>While using the app, we store data you enter, including:</p>
+<ul>
+<li>Fitness and workout activity (exercises, sets, reps, calorie/nutrition entries, weight, water/creatine/protein tracking)</li>
+<li>Friend connections and group membership you create within the app</li>
+<li>App settings and customization preferences</li>
+</ul>
+
+<h2>How We Use Your Information</h2>
+<p>We use this information solely to operate the app's features: syncing your data across your devices, displaying your progress, and enabling the friends/groups social features you opt into. We do not sell your data or use it for advertising.</p>
+
+<h2>Data Storage</h2>
+<p>Your data is stored using Google Firebase (Firestore and Firebase Authentication), a third-party cloud service. Firebase's own privacy practices are described at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>Subscriptions &amp; Purchases</h2>
+<p>FitBoh offers an optional auto-renewing subscription (FitBoh Pro) that unlocks calorie, water, and protein tracking plus custom workouts after an initial free period. Subscriptions are purchased and managed entirely through Apple's App Store using StoreKit — we do not collect, receive, or store your payment card or billing details. Apple shares your subscription status with the app (e.g., whether a subscription is currently active) so it can unlock the relevant features; see Apple's own privacy policy at <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a> for how Apple handles your payment information.</p>
+
+<h2>Data Sharing</h2>
+<p>We do not share your personal information with third parties except:</p>
+<ul>
+<li>Firebase/Google, as our data storage and authentication provider</li>
+<li>Other users you explicitly connect with via the app's friends/groups features (they can see the profile info and activity you choose to share)</li>
+</ul>
+
+<h2>Your Choices</h2>
+<p>You can delete your account and associated data from within the app's settings at any time. You may also contact us at <a href="mailto:devBeauP@gmail.com">devBeauP@gmail.com</a> to request deletion.</p>
+
+<h2>Children's Privacy</h2>
+<p>FitBoh is not directed at children under 13, and we do not knowingly collect data from children under 13.</p>
+
+<h2>Changes to This Policy</h2>
+<p>We may update this policy from time to time. Changes will be posted at this URL with an updated revision date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy? Contact us at <a href="mailto:devBeauP@gmail.com">devBeauP@gmail.com</a>.</p>
+</body>
+</html>
